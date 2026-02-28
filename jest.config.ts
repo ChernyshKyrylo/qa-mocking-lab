@@ -5,6 +5,7 @@ const config: Config = {
     testEnvironment: "node",
     testMatch: ["**/tests/**/*.test.ts"],
     collectCoverageFrom: ["src/**/*.ts"],
+    coverageReporters: ["text", "lcov", "clover", "json-summary"],
     // вимога щодо 80% покриття
     coverageThreshold: {
         global: {
